@@ -170,6 +170,15 @@ try {
             }
         }
     }
+    # The runtime starts in the session profile, so its first lookup of ./lang fails.
+    # In December Barony mounts the 'merry' holiday theme, whose small partial en.txt
+    # then replaces the full base language file and almost all UI text disappears.
+    # Copying the retail lang folder into the profile makes the base language files
+    # load first with the holiday overrides on top, matching vanilla Barony.
+    $gameLang = Join-Path $GamePath 'lang'
+    if (Test-Path -LiteralPath $gameLang -PathType Container) {
+        Copy-Item -LiteralPath $gameLang -Destination (Join-Path $profile 'lang') -Recurse -Force
+    }
     $arguments = @('-windowed', '-size=1280x720', ('-datadir=' + $GamePath))
     if ($Mode -eq 'Delve') { $arguments += '-raid-profile=' + (Join-Path $profile 'delve-profile.json') }
     if ($ConnectLobby) {

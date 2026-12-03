@@ -1,4 +1,5 @@
 """Check the combined portable release, without opening a game unless requested."""
+import os
 from pathlib import Path
 import argparse
 import hashlib
@@ -11,7 +12,7 @@ import uuid
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
-GAME = Path(r'F:\Steam\steamapps\common\Barony')
+GAME = Path(os.environ.get('BARONY_GAME', r'F:\Steam\steamapps\common\Barony'))
 VERSION = '0.20.5'
 
 

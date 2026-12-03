@@ -10,7 +10,7 @@ import uuid
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
-GAME = Path(r'F:\Steam\steamapps\common\Barony')
+GAME = Path(os.environ.get('BARONY_GAME', r'F:\Steam\steamapps\common\Barony'))
 VERSION = '0.20.5'
 FOLDER = 'Dungeon-Delve-' + VERSION
 

@@ -5,7 +5,8 @@ the native runtime and mod content. Requires an owned compatible Steam Barony
 5.0.2 installation, Windows x64 and .NET Framework 4.5+ (included with Windows 10/11).
 Private 2-4 player games through Steam invites or Direct IP; protocol 35, framework API 1.
 
-November 27 full release: `v0.20.5-full.1`. Merchant browsing shows full item
+December 2 full release: `v0.20.5-full.2`. Fixes missing text during Barony's
+December holiday theme. Merchant browsing shows full item
 effects, rarity and exact rolls. Used hatches/portals disappear for every peer.
 Spell preparation takes twice vanilla time before equipment/spellbook bonuses.
 Every player must install this updated build, including users of older 0.20.5.
@@ -58,7 +59,7 @@ also works outside the game directory through Steam discovery.
 Close Dungeon Delve on every PC. Rename the existing Dungeon-Delve-0.20.5
 supporting folder, then run the new Setup or extract the complete new ZIP into
 the Barony directory. Copying only Dungeon Delve.exe does not update gameplay.
-The new release.json identifies distribution revision full-windows-20261127-1.
+The new release.json identifies distribution revision full-windows-20261202-1.
 
 If Dungeon Delve.exe is missing, copy it from the root of the full ZIP to sit
 beside retail barony.exe, with the existing Dungeon-Delve-0.20.5 supporting folder

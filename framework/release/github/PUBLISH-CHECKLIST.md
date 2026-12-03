@@ -15,7 +15,7 @@ rules/protocol are unchanged. Do not replace the published 0.17.1 assets in plac
    Do not upload local evidence, saves, SDK caches, DLLs, the `player/` staging
    directory or binaries to Git history. Source belongs in main; include it in
    a release only if the owner separately requests that.
-4. Create a release/tag `v0.20.5-full.1`. Use the prepared RELEASE-NOTES.md and attach
+4. Create a release/tag `v0.20.5-full.2`. Use the prepared RELEASE-NOTES.md and attach
    `Dungeon-Delve-0.20.5-windows-x64.zip` and `SHA256SUMS.txt` from the output
    directory. GitHub's automatic source archives are NOT playable packages.
    For an installer, build with `framework/tools/build_installer.py` or pass

@@ -1,4 +1,5 @@
 """Assemble Workshop content and a separate portable player runtime, never publish."""
+import os
 from pathlib import Path
 import hashlib
 import json
@@ -7,7 +8,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
 VERSION = '0.20.5'
-GAME = Path(r'F:\Steam\steamapps\common\Barony')
+GAME = Path(os.environ.get('BARONY_GAME', r'F:\Steam\steamapps\common\Barony'))
 PRODUCTION_HASH = '6b16284211284040c306b5ace4f2c33164c55ec7713008e007697b984b13f667'
 GAME_HASH = '8566da37bc39ea5a1ed08a8ad57608af4f019fb415869258fb3c1d310b4419e4'
 DLLS = ('fmod.dll', 'glew32.dll', 'libfreetype-6.dll', 'libpng16-16.dll', 'physfs.dll',

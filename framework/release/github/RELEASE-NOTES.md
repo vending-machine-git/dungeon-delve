@@ -1,8 +1,13 @@
-# Dungeon Delve 0.20.5 - Full Windows Release (November 27)
+# Dungeon Delve 0.20.5 - Full Windows Release (December 2)
 
 The complete current Dungeon Delve package for private 2-4 player Barony games.
 This release supersedes all earlier downloads and includes every shipped update.
 
+- **Fixed:** almost all menu and in-game text disappeared from December 1. Barony
+  turns on its holiday theme in December, and the mod loaded that theme's small
+  partial language file instead of the full one. The launcher now loads Barony's
+  full language files first, with the holiday additions on top.
+  The runtime, content, gameplay and protocol are unchanged from `v0.20.5-full.1`.
 - Merchant stock, buyback and sale items show full native item tooltips with
   effects, rarity and exact rolls, alongside the usual prices and trading controls.
 - Used hatches and portals disappear for everyone, including their lights and
@@ -22,9 +27,9 @@ No earlier mod release or Workshop subscription is required.
 **Updating:** close Dungeon Delve on every PC. Rename an existing
 **Dungeon-Delve-0.20.5** supporting folder before installing/extracting this
 complete package. Updating only the launcher will not update gameplay.
-All peers need this November 27 full release (`v0.20.5-full.1`), including players
+All peers need this December 2 full release (`v0.20.5-full.2`), including players
 who already have the older 0.20.5. Runtime/content 0.20.5, protocol 35, API 1;
-distribution revision **full-windows-20261127-1**.
+distribution revision **full-windows-20261202-1**.
 
 Requires an owned compatible Steam Windows Barony 5.0.2 installation and Windows
 x64. The launcher copies verified DLLs from your own game. Retail files, personal
